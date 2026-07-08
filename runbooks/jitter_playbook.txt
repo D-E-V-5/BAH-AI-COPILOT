@@ -1,0 +1,1 @@
+Issue: High Jitter. Root Cause: QoS policy misconfiguration. Remediation: Reapply standard QoS template to interface.
